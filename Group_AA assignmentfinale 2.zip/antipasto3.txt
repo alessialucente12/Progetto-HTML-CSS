@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang=it>
+	<head>
+		<meta charset="UTF-8" />
+		<title>Sito web di cucina</title>
+		<meta name="keywords" content="cucina, antipasti, pasta sfoglia, pomodor, html"/>
+		<meta name="description" content="sito web di cucina"/>
+		<meta name="author" content="Alessia Lucente, Martina Mantella, Letizia Pacilli"/>
+		<link rel="stylesheet" type="text/css" href="style.css"/>
+	</head>
+<body>
+<header>
+<a href="index.html">
+<img src="immagini/logo.png" alt="logo" title="logo" class="logo"/>
+</a>
+</header>
+<nav>
+<ul>
+<li> <strong> Menù </strong> </li>
+					<li> <em>Antipasti</em> 
+<br/><br/>
+<a href="index.html"> Home Page </a> 
+</li>
+</ul>
+</nav>
+<br/>
+<article>
+<h1> PIZZETTE DI SFOGLIA</h1>
+<img src="https://www.giallozafferano.it/images/21-2103/Pizzette-di-sfoglia_780x520_wm.jpg" alt="pizzette di sfoglia" title="pizzette di sfoglia" id="pizzettedisfoglia"/>
+<br/>
+<h2> Tabella ingredienti </h2>
+
+<table class="table">
+		<tr>
+		<th> Ingedienti </th>
+		<th> Quanità </th>
+		</tr>
+		<tr>
+		<td> Pasta sfoglia </td>
+		<td> 230 g </td>
+		</tr>
+		<tr>
+		<td> Passata di pomodoro </td>
+		<td> 100 g </td>
+		</tr>
+		<tr>
+		<td> Origano </td>
+		<td> q.b.  </td>
+		</tr>
+		<tr>
+		<td> Olio xtravergine d'oliva </td>
+		<td> q.b. </td>
+		</tr>
+		</table>
+<br/><br/><br/>
+<h2> Procedimento </h2>
+<ol>
+<li>Per realizzare le pizzette di sfoglia stendete il rotolo di pasta sfoglia sul piano di lavoro e coppatelo con un coppapasta del diametro di 7 cm: otterrete all'incirca 14 dischetti. Trasferite i dischetti su una leccarda foderata con carta forno, distanziandoli di qualche cm. </li>
+<li>
+Bucherellate la sfoglia con una forchetta. Distribuite un cucchiaio di passata di pomodoro su ogni dischetto, poi condite con un goccio di olio. </li>
+<li>Aggiungete un pizzico di origano e cuocete in forno statico preriscaldato a 200° per circa 20 minuti, sul ripiano medio. Quando saranno belle dorate, sfornate le pizzette di sfoglia e lasciate leggermente intiepidire prima di servirle! </li>
+</ol>
+</article>
+
+<aside>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/RkqJHAH1Rm0?si=nUynJAH8XgDzbRr_" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</aside>
+
+<footer>
+Sito web di Alessia Lucente, Martina Mantella, Letizia Pacilli
+</footer>
+
+</body>
+
+</html>

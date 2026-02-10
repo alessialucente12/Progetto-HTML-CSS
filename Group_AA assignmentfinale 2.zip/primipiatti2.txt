@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang=it>
+	<head>
+		<meta charset="UTF-8" />
+		<title>Sito web di cucina</title>
+		<meta name="keywords" content="cucina, primi piatti, spaghetti, guanciale, html"/>
+		<meta name="description" content="sito web di cucina"/>
+		<meta name="author" content="Alessia Lucente, Martina Mantella, Letizia Pacilli"/>
+		<link rel="stylesheet" type="text/css" href="style.css"/>
+	</head>
+<body>
+<header>
+<a href="index.html">
+<img src="immagini/logo.png" alt="logo" title="logo" class="logo"/>
+</a>
+</header>
+<nav>
+<ul>
+<li> <strong> Menù </strong> </li>
+					<li> <em>Primi Piatti</em> 
+<br/><br/>
+<a href="index.html"> Home Page </a> 
+</li>
+</ul>
+</nav>
+<article>
+<h1> SPAGHETTI ALL'AMATRICIANA </h1>
+<img src="https://www.giallozafferano.it/images/245-24560/Spaghetti-all-Amatriciana_450x300.jpg" alt="spaghetti all'amatriciana" title="spaghetti all'amatriciana" id="spaghettiamatriciana"/>
+<br/>
+<h2> Tabella ingredienti </h2>
+
+<table class="table">
+		<tr>
+		<th> Ingedienti </th>
+		<th> Quanità </th>
+		</tr>
+		<tr>
+		<td> Spaghetti </td>
+		<td> 320 g </td>
+		</tr>
+		<tr>
+		<td> Guanciale </td>
+		<td> 150 g </td>
+		</tr>
+		<tr>
+		<td> Vino bianco </td>
+		<td> q.b.  </td>
+		</tr>
+		<tr>
+		<td> Sale fino </td>
+		<td> q.b. </td>
+		</tr>
+		<tr>
+		<td> Peperoncino fresco </td>
+		<td> 1 </td>
+		</tr>
+		<tr>
+		<td> Pomodori pelati </td>
+		<td> 400 g  </td>
+		</tr>
+		<tr>
+		<td> Pecorino romano </td>
+		<td> 75 g </td>
+		</tr>
+		</table>
+<br/><br/><br/>
+<h2> Procedimento </h2>
+<ol>
+<li> Per preparare gli spaghetti all’amatriciana, per prima cosa mettete a bollire l'acqua per la cottura della pasta da salare poi a bollore. Potete quindi dedicarvi al condimento: prendete il guanciale, eliminate la cotenna e tagliatelo a fette di circa 1 cm di spessore; riducete le fette a listarelle di circa mezzo cm. Fatelo rosolare a fiamma bassa per 7-8 minuti in una padella di ferro oppure di acciaio. Il grasso del guanciale dovrà diventare trasparente e la carne croccante. </li>
+<li>Mescolate spesso facendo attenzione a non bruciarlo. Quando il grasso si sarà sciolto, sfumate con il vino bianco, alzate la fiamma e lasciate evaporare. Trasferite le listarelle di guanciale in un piatto e tenetele da parte. Grattugiate il Pecorino Romano DOP.
+ </li>
+<li>Nella stessa padella con il fondo di cottura del guanciale, ponete il peperoncino intero privato dei semi e versate anche i pomodori pelati sfilacciati a mano 8. Cuocete il sugo a fiamma moderata, per circa 10 minuti e aggiustate di sale a piacere. Versate nel tegame gli spaghetti, cuoceteli al dente. </li>
+<li>Eliminate il peperoncino dal sugo, unite le listarelle di guanciale e mescolate per amalgamare. Scolate gli spaghetti e versateli nella padella con il sugo.</li>
+<li>Saltate molto velocemente la pasta per amalgamarla bene al condimento (se gradite la pasta al dente potete spegnere il fuoco altrimenti versate poca acqua di cottura della pasta per proseguire la cottura). Per finire spolverizzate con il Pecorino Romano DOP grattugiato: i vostri spaghetti all’Amatriciana sono pronti per essere serviti!</li>
+</ol>
+
+</article>
+<aside>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/yx4FOLO_TQY?si=ZfiQRnZM8rRTwMfN" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</aside>
+<footer>
+Sito web di Alessia Lucente, Martina Mantella, Letizia Pacilli
+</footer>
+</body>
+</html>

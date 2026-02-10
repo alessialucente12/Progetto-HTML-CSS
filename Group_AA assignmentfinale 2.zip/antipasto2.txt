@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang=it>
+	<head>
+		<meta charset="UTF-8" />
+		<title>Sito web di cucina</title>
+		<meta name="keywords" content="cucina, antipasti, gamberi, salsa rosa, html"/>
+		<meta name="description" content="sito web di cucina"/>
+		<meta name="author" content="Alessia Lucente, Martina Mantella, Letizia Pacilli"/>
+		<link rel="stylesheet" type="text/css" href="style.css"/>
+	</head>
+<body>
+<header>
+<a href="index.html">
+<img src="immagini/logo.png" alt="logo" title="logo" class="logo"/>
+</a>
+</header>
+<nav>
+<ul>
+<li> <strong> Menù </strong> </li>
+					<li> <em>Antipasti</em> 
+<br/><br/>
+<a href="index.html"> Home Page </a> 
+</li>
+</ul>
+</nav>
+
+<br/>
+
+<article>
+<h1>COCKTAIL DI GAMBERETTI</h1>
+<img src="https://www.giallozafferano.it/images/173-17359/Cocktail-di-gamberetti_450x300.jpg" alt="cockatil di gamberi" title="cocktail di gamberi" id="cocktailgamberi"/>
+<br/>
+<h2> Tabella ingredienti </h2>
+
+<table class="table">
+		<tr>
+		<th> Ingedienti </th>
+		<th> Quanità </th>
+		</tr>
+		<tr>
+		<td> Gamberetti </td>
+		<td> 16 </td>
+		</tr>
+		<tr>
+		<td> Limoni </td>
+		<td> 4 fette </td>
+		</tr>
+		<tr>
+		<td> Lattuga </td>
+		<td> 60 g  </td>
+		</tr>
+		<tr>
+		<td> Tuorli </td>
+		<td> 1 </td>
+		</tr>
+		<tr>
+		<td> Succo di limone </td>
+		<td> 15 g </td>
+		</tr>
+		<tr>
+		<td> Olio di semi di girasole </td>
+		<td> 120 g </td>
+		</tr>
+		<tr>
+		<td> Sale fino </td>
+		<td> q.b. </td>
+		</tr>
+		<tr>
+		<td> Pepe nero </td>
+		<td> q.b. </td>
+		</tr>
+		<tr>
+		<td> Ketchup </td>
+		<td> 45 g </td>
+		</tr>
+		<tr>
+		<td> Tabasco </td>
+		<td> q.b. </td>
+		</tr>
+		<tr>
+		<td> Salsa Worcestershire </td>
+		<td> 1 cucchiaino </td>
+		</tr>
+		<tr>
+		<td> Brandy </td>
+		<td> 1 cucchiaino </td>
+		</tr>
+		</table>
+
+<br/><br/><br/>
+<h2> Procedimento </h2>
+<ol>
+<li>Per preparare il cocktail di gamberetti cominciate dalla maionese. Nel bicchiere di un mixer versate il tuorlo insieme a sale, pepe e al succo di limone filtrato poi versate l’olio di semi a filo, molto lentamente, mentre tenete in funzione il frullatore ad immersione.</li>
+<li>Dopo pochi istanti avrete ottenuto la maionese della giusta consistenza cremosa, passate quindi alla preparazione della salsa cocktail. Versate la maionese in una ciotola e aggiungete il ketchup, la worcestershire sauce, poi il brandy e mescolate il tutto. Infine unite qualche goccia di tabasco, mescolate ancora e tenete da parte al fresco. Passate alla pulizia dei gamberetti: staccate tutte le code e pulitele dalle zampette e dal carapace lasciando però attaccata la coda. Incidete con una lama liscia il dorso di ciascun gamberetto per estrarre più facilmente l’intestino. </li>
+<li>A questo punto disponete code alla volta su una schiumarola e immergetele per circa 10 secondi in acqua bollente, il tempo necessario per sbollentare i gamberetti e farli arricciare un po’  dopodiché scolatele su un piatto e proseguite con tutte le altre. Infine tagliate a listarelle l’insalata iceberg e avete tutto pronto per la composizione.</li>
+<li>In un bicchiere da cocktail (va bene anche un bicchiere alto o un altro recipiente se preferite), versate una cucchiaiata di salsa cocktail, poi aggiungete un ciuffetto di insalata e versate ancora un po’ di salsa. Disponete 4 gamberetti per bicchiere e infine decorate con una fettina di limone. Ecco pronto il cocktail di gamberetti: servite subito oppure mettetelo al fresco per una mezzoretta in frigorifero!</li>
+</ol>
+</article>
+
+<aside><iframe width="560" height="315" src="https://www.youtube.com/embed/TKDQt7a21ZQ?si=k60TtRdQwmmPVr_K" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</aside>
+
+<footer>
+Sito web creato da Alessia Lucente, Martina Mantella, Letizia Pacilli
+</footer>
+
+</body>
+
+</html>
+		

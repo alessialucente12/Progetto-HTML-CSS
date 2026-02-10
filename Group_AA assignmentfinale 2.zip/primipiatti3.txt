@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang=it>
+	<head>
+		<meta charset="UTF-8" />
+		<title>Sito web di cucina</title>
+		<meta name="keywords" content="cucina, primi piatti, spaghetti, cacio, pepe, html"/>
+		<meta name="description" content="sito web di cucina"/>
+		<meta name="author" content="Alessia Lucente, Martina Mantella, Letizia Pacilli"/>
+		<link rel="stylesheet" type="text/css" href="style.css"/>
+	</head>
+<body>
+<header>
+<a href="index.html">
+<img src="immagini/logo.png" alt="logo" title="logo" class="logo"/>
+</a>
+</header>
+<nav>
+<ul>
+<li> <strong> Menù </strong> </li>
+					<li> <em>Primi Piatti</em> 
+<br/><br/>
+<a href="index.html"> Home Page </a> 
+</li>
+</ul>
+</nav>
+<article>
+<h1> SPAGHETTI CACIO E PEPE </h1>
+<img src="https://www.giallozafferano.it/images/219-21989/Spaghetti-Cacio-e-Pepe_450x300.jpg" alt="spaghetti cacio e pepe" title="spaghetti cacio e pepe" id="spaghetticacioepepe"/>
+<br/>
+<h2> Tabella ingredienti </h2>
+
+<table class="table">
+		<tr>
+		<th> Ingedienti </th>
+		<th> Quanità </th>
+		</tr>
+		<tr>
+		<td> Spaghetti </td>
+		<td> 320 g </td>
+		</tr>
+		<tr>
+		<td> Pecorino romano</td>
+		<td> 200 g </td>
+		</tr>
+		<tr>
+		<td> Pepe nero in grani </td>
+		<td> 5 g  </td>
+		</tr>
+	
+		</table>
+<br/><br/><br/>
+<h2> Procedimento </h2>
+<ol>
+<li> Per preparare gli spaghetti cacio e pepe per prima cosa mettete sul fuoco una pentola con l’acqua per cuocere la pasta: riempitela con circa metà dell’acqua che usate di solito, in questo modo sarà più ricca di amido. Nel frattempo grattugiate il Pecorino romano e trasferitelo quasi tutto in una ciotola, tenendone un po’ da parte per l’impiattamento. Quando l’acqua sarà arrivata a bollore, salate moderatamente e tuffate gli spaghetti. Intanto pestate i grani di pepe con un batticarne (oppure usate un macinino lasciandolo piuttosto lento in modo da avere anche pezzetti più grandi di pepe). </li>
+<li> Versate il pepe in un’ampia padella antiaderente e tostatelo a fuoco dolce, mescolando con un mestolo di legno. Sfumate con un paio di mestoli dell’acqua di cottura della pasta. Continuate a mescolare a fuoco dolce.
+ </li>
+<li> Scolate gli spaghetti 2-3 minuti prima rispetto al tempo indicato sulla confezione e trasferiteli nella padella, avendo cura di conservare l’acqua di cottura. Terminate la cottura degli spaghetti in padella, risottandoli, aggiungendo quindi acqua calda al bisogno e rimestando continuamente con le pinze. Aspettate che il fondo della padella sia quasi asciutto prima di aggiungere altra acqua. </li>
+<li>Potete preparare la crema di Pecorino (non iniziate prima perché tenderebbe a rapprendersi o a risultare troppo fredda rispetto alla temperatura della pasta): versate un mestolo di acqua di cottura calda nella ciotola con il Pecorino grattugiato, poi mescolate energicamente con una frusta a mano. La consistenza che dovrete ottenere è più pastosa che cremosa, non preoccupatevi se sarà molto asciutta. Qualora una volta pronta la crema la pasta non dovesse essere pronta per la mantecatura, ponete brevemente la ciotola sulla pentola con l’acqua calda continuando a mescolare con la frusta, così da avere la crema a una temperatura simile a quella della pasta. </li>
+<li>Quando gli spaghetti saranno giunti a cottura, spegnete il fuoco e unite la crema di Pecorino, rimestando di continuo con le pinze Per la cremosità ideale regolatevi aggiungendo più Pecorino oppure poca acqua di cottura al bisogno. Servite i vostri spaghetti cacio e pepe spolverizzando con il restante Pecorino grattugiato e altro pepe macinato al momento a piacere. </li>
+</ol>
+</article>
+<aside><iframe width="560" height="315" src="https://www.youtube.com/embed/eUpzJs-k0Hg?si=TXhhZM4o9-e-KY80" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</aside>
+<footer>
+Sito web di Alessia Lucente, Martina Mantella, Letizia Pacilli
+</footer>
+</body>
+</html>

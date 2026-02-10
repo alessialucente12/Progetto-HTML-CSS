@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang=it>
+	<head>
+		<meta charset="UTF-8" />
+		<title>Sito web di cucina</title>
+		<meta name="keywords" content="cucina, tiramisù, uova, mascarpone, html"/>
+		<meta name="description" content="sito web di cucina"/>
+		<meta name="author" content="Alessia Lucente, Letizia Pacilli, Martina Mantella "/>
+		<link rel="stylesheet" type="text/css" href="style.css"/>
+	</head>
+<body>
+<header>
+<a href="index.html">
+<img src="immagini/logo.png" alt="logo" title="logo" class="logo"/>
+</a>
+</header>
+<nav>
+<ul>
+<li> <strong> Menù </strong> </li>
+					<li> <em>Dolci</em> 
+<br/><br/>
+<a href="index.html"> Home Page </a> 
+</li>
+</ul>
+</nav>
+<article>
+<h1> TIRAMISU' </h1>
+<img src="immagini/tiramisù.png" alt="tiramisù" title="tiramisù" id="tiramisù"/>
+<br/>
+<h2> Tabella ingredienti </h2>
+
+<table class="table">
+		<tr>
+		<th> Ingedienti </th>
+		<th> Quanità </th>
+		</tr>
+		<tr>
+		<td>  Mascarpone  </td>
+		<td> 750 g </td>
+		</tr>
+		<tr>
+		<td> Savoiardi  </td>
+		<td> 250 g </td>
+		</tr>
+		<tr>
+		<td> Caffè </td>
+		<td> 300 g </td>
+		</tr>
+		<tr>
+		<td> Uova </td>
+		<td> 5 </td>
+		</tr>
+		<tr>
+		<td> Zucchero </td>
+		<td> 120 g </td>
+		</tr>
+	
+
+                                   
+		</table>
+<br/><br/><br/>
+<h2> Procedimento </h2>
+<ol>
+<li> Per preparare il tiramisù preparate il caffé con la moka per ottenerne 300 g, poi zuccherate a piacere (noi abbiamo messo un cucchiaino) e lasciatelo raffreddare in una ciotolina bassa e ampia. Separate le uova dividendo gli albumi dai tuorli. Montate i tuorli con le fruste elettriche, versando solo metà dose di zucchero. </li>
+<li> Non appena il composto sarà diventato chiaro e spumoso, e con le fruste ancora in funzione, potrete aggiungere il mascarpone, poco alla volta. </li>
+<li> Incorporato tutto il formaggio avrete ottenuto una crema densa e compatta. Pulite molto bene le fruste e passate a montare gli albumi. Quando saranno schiumosi versate il restante zucchero un po’ alla volta. </li>
+<li> Dovrete montarli a neve ben ferma.Prendete una cucchiaiata di albumi e versatela nella ciotola con la crema di mascarpone e mescolate energicamente con una spatola. Dopodiché procedete ad aggiungere la restante parte di albumi, poco alla volta mescolando molto delicatamente dal basso verso l'alto. </li>
+<li> Distribuitene una generosa cucchiaiata sul fondo di una pirofila di vetro, grande 30x19,5cm e distribuite per bene su tutta la base. Inzuppate per pochi istanti i savoiardi nel caffè freddo prima da un lato e poi dall’altro. </li>
+<li> Man mano distribuite i savoiardi imbevuti nella pirofila, cercando di sistemarli tutti in un verso, così da ottenere un primo strato di biscotti. Aggiungete altra crema al mascarpone e livellatela in modo da coprirli completamente e continuate a distribuire i savoiardi imbevuti nel caffè, poi realizzate un altro strato di crema, e livellate bene la superficie.</li>
+
+<li> Trasferite la crema rimasta in un sac-à-poche con beccuccio liscio di diametro 12 mm e realizzare dei ciuffetti per tutta la dimensione della teglia.Spolverizzatela con del cacao amaro in polvere,e lasciate rassodare in frigorifero per un paio d’ore. </li>
+</ol>
+</article>
+<aside>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/9YCaRsHE8g4?si=StWyYYqxXqtT5lbI" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</aside>
+<footer>
+Sito web di Alessia Lucente, Martina Mantella, Letizia Pacilli
+</footer>
+</body>
+</html>

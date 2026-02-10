@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang=it>
+	<head>
+		<meta charset="UTF-8" />
+		<title>Sito web di cucina</title>
+		<meta name="keywords" content="cucina, torta di mele, mele, html"/>
+		<meta name="description" content="sito web di cucina"/>
+		<meta name="author" content="Alessia Lucente, Letizia Pacilli, Martina Mantella "/>
+		<link rel="stylesheet" type="text/css" href="style.css"/>
+	</head>
+<body>
+<header>
+<a href="index.html">
+<img src="immagini/logo.png" alt="logo" title="logo" class="logo"/>
+</a>
+
+</header>
+<nav>
+<ul>
+<li> <strong> Menù </strong> </li>
+					<li> <em>Dolci</em> 
+<br/><br/>
+<a href="index.html"> Home Page </a> 
+</li>
+</ul>
+</nav>
+<article>
+<h1> TORTA DI MELE  </h1>
+<img src=" immagini/tortadimele.jpg" alt="torta di mele" title="torta di mele" id="tortadimele"/>
+<br/>
+<h2> Tabella ingredienti </h2>
+
+<table class="table">
+		<tr>
+		<th> Ingedienti </th>
+		<th> Quanità </th>
+		</tr>
+		<tr>
+		<td> Mele renette </td>
+		<td> 930 g </td>
+		</tr>
+		<tr>
+		<td> Farina 00  </td>
+		<td> 250 g </td>
+		</tr>
+		<tr>
+		<td> Latte intero </td>
+		<td> 150g </td>
+		</tr>
+	                   <tr>
+		<td> Limoni  </td>
+		<td> 1 </td>
+		</tr>
+		<tr>
+		<td> Cannella in polvere  </td>
+		<td> ½ cucchiaino </td>
+		</tr>
+		<tr>
+		<td> Zucchero  </td>
+		<td> 200 g </td>
+		</tr>
+                                      <tr>
+		<td> Burro  </td>
+		<td> 100 g </td>
+		</tr>
+		<tr>
+		<td> Uova  </td>
+		<td> 2 </td>
+		</tr>
+		<tr>
+		<td> Lievito in polvere per dolci  </td>
+		<td> 16 g </td>
+		</tr>
+	                   <tr>
+		<td> Sale fino  </td>
+		<td> 1 pizzico </td>
+		</tr>
+                                     <tr>
+		<td> Zucchero a velo  </td>
+		<td> Spolverata </td>
+		</tr>
+		</table>
+<br/><br/><br/>
+<h2> Procedimento </h2>
+<ol>
+<li>  Per preparare la torta di mele come prima cosa sbucciate le mele. Tagliatele a spicchi ed eliminate il torsolo. Tagliatele poi a fettine sottili dal lato corto. In una ciotola versate le uova e lo zucchero.  </li>
+<li>  Montate con le fruste elettriche e non appena il composto sara' chiaro e spumoso aggiungete un pizzico di sale . Versate poi anche il burro tiepido, e la cannella.</li>
+<li>  Aggiungete la scorza di limone grattugiata,e sbattete ancora. Setacciate all'interno la farina. </li>
+<li> Setacciate anche il lievito , e mescolate ancora con le fruste, aggiungendo il latte lentamente.  Dovrete ottenere un composto liscio e cremoso. </li>
+<li> Versate all'interno le mele,  e mescolate bene. Non preoccupatevi se sembrano molte. Trasferite il composto all'interno di uno stampo da 22 cm imburrata e cosparsa di zucchero.  </li>
+<li> Livellate la superficie,e cuocete in forno statico preriscaldato a 180° per 55 minuti. Fate la prova dello stecchino prima di sfornare il dolce, poi lasciatelo intiepidire e sformatelo. Spolverizzate con zucchero a velo e servite la vostra torta di mele. </li>
+</ol>
+</article>
+<aside>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/mXe8m-uMeOs?si=3c2ti3mxOkgYS9_Q" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></aside>
+<footer>
+Sito web di Alessia Lucente, Martina Mantella, Letizia Pacilli
+</footer>
+</body>
+</html>

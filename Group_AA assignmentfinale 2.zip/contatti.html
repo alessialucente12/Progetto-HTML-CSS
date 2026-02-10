@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+		<meta charset="UTF-8">
+		<title>Sito web di cucina</title>
+		<meta name="keywords" content="form, html">
+		<meta name="description" content="sito web di cucina">
+<meta name="author" content="Alessia Lucente, Letizia Pacilli, Martina Mantella"/>
+		<link rel="stylesheet" type="text/css" href="style.css">
+	</head>
+<body>
+<header>
+<a href="index.html">
+<img src="immagini/logo.png" alt="logo" title="logo" class="logo"/>
+</a>
+</header>
+<nav>
+<ul>
+<li> <strong> Menù </strong> </li>
+					<li> <em>Contatti & Form</em> 
+<br/><br/>
+<a href="index.html"> Home Page </a> 
+</li>
+</ul>
+</nav>
+<article>
+<h2>CONTATTI</h2> 
+<p id="informazioni"> Sono Aurora Cavallo e questi sono i contatti della mia azienda: </p>
+
+<div class="contatti">Recapito telefonico: +39 3845762196 </div>
+<div class="contatti"> Fax: 707-584-0014 </div>
+<div class="contatti"> Indirizzo email: incucinaconcookergirl@gmail.com </div>
+<address> Sede legale: Corso Brianza, 55 Milano (MI); Italia </address>
+<br/>
+<a href="https://www.instagram.com/cooker.girl/" target="blank">
+LINK AL MIO PROFILO INSTAGRAM
+</a>
+<br/>
+<a href="https://www.tiktok.com/@cooker.girl" target="blank">
+LINK AL MIO PROFILO TIK TOK
+</a>
+<br/>
+		<h2> FORM </h2>
+
+<form action="mailto:alessia.lucente@edu.unito.it" method="post" enctype="text/plain" name="form">
+<fieldset>
+
+		Nome: <br/>
+		<label for="nome">Nome:</label>  <input type="text" name="nome" placeholder="scrivi il tuo nome" size="45" maxlength="45" id="nome"> 
+		<br/><br/>
+
+		Cognome: <br/>
+		<label for="cognome">Cognome:</label>  <input type="text" name="cognome" placeholder="scrivi il tuo cognome" size="45" maxlength="45" id="cognome"> 
+		<br/><br/>
+</fieldset>
+<br/><br/>
+<fieldset>
+
+		Commento: <br/>
+		<label for="text">Commento:</label> <textarea name="nametext" cols="50" rows="6" id="text"> Inserisci il tuo messaggio </textarea>
+		<br/><br/>
+</fieldset>
+<fieldset>
+
+Genere:<br>
+		<label for="femmina"><input type="radio" name="genere" value="F" id="femmina"> Femmina</label>
+		<label for="maschio"><input type="radio" name="genere" value="M" id="maschio"> Maschio</label>
+</fieldset>
+		<br/><br/>
+<fieldset>
+Preferenza: <br/>
+		<label for="insalata"><input type="checkbox" name="Antipasti" value="Insalata russa" id="insalata"> Insalata russa</label>
+
+		<label for="mozzarella"><input type="checkbox" name="Antipasti" value="Mozzarelle in carrozza" id="mozzarella"> Mozzarelle in carrozza</label>
+
+<label for="gamberi"><input type="checkbox" name="Antipasti" value="Cocktail di gamberi" id="gamberi"> Cocktail di gamberi</label>
+
+<label for="pizzette"><input type="checkbox" name="Antipasti" value="Pizzette di sfoglia" id="pizzette"> Pizzette di sfoglia</label>
+
+		<label for="carbonara"><input type="checkbox" name="Primi" value="Pasta alla carbonara" id="carbonara"> Pasta alla carbonara</label>
+
+<label for="salmone"><input type="checkbox" name="Primi" value="Pasta panna e salmone" id="salmone"> Pasta panna e salmone</label>
+
+<label for="amatriciana"><input type="checkbox" name="Primi" value="Spaghetti all'amatriciana" id="amatriciana"> Spaghetti all'amatriciana</label>
+
+<label for="caciopepe"><input type="checkbox" name="Primi" value="Spaghetti cacio e pepe" id="caciopepe"> Spaghetti cacio e pepe</label>
+
+<label for="mascarpone"><input type="checkbox" name="Dolci" value="Tiramisù" id="mascarpone"> Tiramisù</label>
+
+<label for="mele"><input type="checkbox" name="Dolci" value="Torta di mele" id="mele"> Torta di mele</label> 
+
+<label for="cioccolato"><input type="checkbox" name="Dolci" value="Salame di cioccolato" id="cioccolato"> Salame di cioccolato</label>
+
+<label for="tenerina"><input type="checkbox" name="Dolci" value="Torta tenerina" id="tenerina"> Torta tenerina</label> 
+</fieldset>
+
+		<br/><br/>
+		Qual è la tua età?: <br/>
+		<label for="età">Scegli la tua età</label>
+		<select name="età" id="età">
+		<option value="1">meno di 18 </option>
+		<option value="2">tra 18 e 25</option>
+		<option value="2">tra 26 e 35</option>
+		<option value="3">tra 36 e 45</option>
+		<option value="2">più di 46</option>
+		</select>
+		<br/><br/>
+		Da dove vieni? <br/>
+		<label for="paese">Scegli il tuo paese:</label>
+		<select name="country" id="paese">
+		<optgroup label="Europa">
+		<option value="Alb">Albania</option>
+		<option value="And">Andorra</option>
+		<option value="Arm">Armenia</option>
+		<option value="Aus">Austria</option>
+		<option value="Bos">Bosnia-Erzegovina</option>
+		<option value="Bel">Belgio</option>
+		<option value="Bul">Bulgaria</option>
+		<option value="Cro">Croazia</option>
+		<option value="Cip">Cipro</option>
+		<option value="Dan">Danimarca</option>
+		<option value="Est">Estonia</option>
+		<option value="Fin">Finlandia</option>
+		<option value="Fra">Francia</option>
+		<option value="Ger">Germania</option>
+		<option value="Gre">Grecia</option>
+		<option value="Isl">Islanda</option>
+		<option value="Irl">Irlanda</option>
+		<option value="Ita">Italia</option>
+		<option value="Let">Lettonia</option>
+		<option value="Lit">Lituania</option>
+		<option value="Lus">Lussemburgo</option>
+		<option value="Mal">Malta</option>
+		<option value="Mol">Moldova</option>
+		<option value="Pol">Polonia</option>
+		<option value="Por">Portogallo</option>
+		<option value="Rom">Romania</option>
+		<option value="Spa">Spagna</option>
+		<option value="Sve">Svezia</option>
+		<option value="Svi">Svizzera</option>
+		<option value="Ucr">Ucraina</option>
+		<option value="Ung">Ungheria</option>
+		</optgroup>
+		<optgroup label="Altri continenti">
+		<option value="Ame">America</option>
+		<option value="Asi">Asia</option>
+		<option value="Afr">Africa</option>
+		<option value="Oce">Oceania</option>
+		</optgroup>
+		</select>
+		<br/><br/>
+		
+<label for="email">Email:</label> <br/>
+		<input type="email" name="email" id="email" placeholder="Inserisci email">
+		<br/><br/>
+		
+		
+		<label for="telefono">Telefono:</label> <br/>
+		<input type="tel" name="telefono" id="telefono" placeholder="Inserisci telefono">
+		<br/><br/>
+
+		<label for="data_partenza">Data:</label> <br/>
+		<input type="date" name="data_partenza" id="data_partenza" step="1" min="1920-01-01" max="2024-01-01"> <br/><br/>
+
+		
+	<label for="invia">Invia:<input type="submit" value="invia" id="invia"></label>
+	<label for="cancella">Cancella:<input type="reset" value="cancella" id="cancella"></label>
+		</form>
+	</article>
+<footer>
+Sito web creato da Alessia Lucente, Martina Mantella, Letizia Pacilli
+</footer>
+</body>
+</html>

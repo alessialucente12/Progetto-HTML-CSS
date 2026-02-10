@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang=it>
+	<head>
+		<meta charset="UTF-8" />
+		<title>Sito web di cucina</title>
+		<meta name="keywords" content="tagliatelle, panna, cipolle, salmone, html"/>
+		<meta name="description" content="Pasta panna e salmone"/>
+<meta name="author" content="Alessia Lucente, Martina Mantella, Letizia Pacilli"/>
+		<link rel="stylesheet" type="text/css" href="style.css"/>
+	</head>
+<body>
+<header>
+<a href="index.html">
+<img src="immagini/logo.png" alt="logo" title="logo" class="logo"/>
+</a>
+</header>
+<nav>
+<ul>
+<li> <strong> Menù </strong> </li>
+					<li> <em>Primi Piatti</em> 
+<br/><br/>
+<a href="index.html"> Home Page </a> 
+</li>
+</ul>
+</nav>
+<br/>
+<article>
+<h1> PASTA PANNA E SALMONE</h1>
+<img src="https://www.giallozafferano.it/images/225-22560/Pasta-al-salmone_450x300.jpg" alt="pasta al salmone" title="pasta al salmone" id="pastasalmone"/>
+<br/>
+<h2>Tabella ingredienti </h2>
+<table class="table">
+		<tr>
+		<th> Ingedienti </th>
+		<th> Quanità </th>
+		</tr>
+		<tr>
+		<td> Tagliatelle </td>
+		<td> 320 g </td>
+		</tr>
+		<tr>
+		<td> Panna fresca liquida </td>
+		<td> 200 g </td>
+		</tr>
+		<tr>
+		<td> Cipolla dorata </td>
+		<td> 1/2 </td>
+		</tr>
+		<tr>
+		<td> Olio extravergine d'oliva </td>
+		<td> q.b. </td>
+		</tr>
+		<tr>
+		<td> Salmone affumicato </td>
+		<td> 400 g </td>
+		</tr>
+		<tr>
+		<td> Brandy </td>
+		<td> 50 g </td>
+		</tr>
+		<tr>
+		<td> Prezzemolo </td>
+		<td> q.b. </td>
+		</tr>
+	<tr>
+<td> Pepe nero </td>
+<td> q.b. </td>
+</tr>
+		</table>
+<br/><br/><br/>
+<h2>Procedimento </h2>
+<ol>
+<li>Per preparare la pasta al salmone, per prima cosa portate a bollore una pentola di acqua per cuocere la pasta e salate al bollore. Tagliate il salmone a striscioline; non riducete il salmone a pezzetti troppo piccoli altrimenti in padella si sfalderanno. Mondate e tritate finemente la cipolla, poi tritate anche il prezzemolo. </li>
+<li>Scaldate l’olio in una padella e soffriggete la cipolla, poi unite il salmone e alzate la fiamma. Dopo aver saltato il salmone per qualche minuto, sfumate con il brandy e lasciate evaporare completamente, poi spegnete il fuoco.</li>
+<li>A questo punto l’acqua sarà arrivata a bollore, quindi salate e cuocete le tagliatelle per il tempo indicato sulla confezione. Nel frattempo versate la panna nella padella col salmone, sempre a fuoco spento. Quando le tagliatelle saranno cotte, scolate e trasferitele direttamente nella padella </li>
+<li>Riaccendete il fuoco e mescolate bene il tutto per far restringere il condimento. Completate con il prezzemolo tritato e una macinata di pepe e servite subito la vostra pasta al salmone affumicato. </li>
+</ol>
+</article>
+<aside>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/wFChENBku6I?si=KgTCCWVa6QMwnQxN" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</aside>
+<footer>
+Sito web di Alessia Lucente, Martina Mantella, Letizia Pacilli
+</footer>
+</body>
+</html>

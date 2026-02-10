@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang=it>
+	<head>
+		<meta charset="UTF-8" />
+		<title>Sito web di cucina</title>
+		<meta name="keywords" content="patate, piselli, carote, cetriolini, html"/>
+		<meta name="description" content="insalata russa"/>
+<meta name="author" content="Alessia Lucente, Martina Mantella, Letizia Pacilli"/>
+		<link rel="stylesheet" type="text/css" href="style.css"/>
+	</head>
+<body>
+<header>
+<a href="index.html">
+<img src="immagini/logo.png" alt="logo" title="logo" class="logo"/>
+</a>
+</header>
+<nav>
+<ul>
+<li> <strong> Menù </strong> </li>
+					<li> <em>Antipasti</em> 
+<br/><br/>
+<a href="index.html"> Home Page </a> 
+</li>
+</ul>
+</nav>
+<br/>
+<article>
+<h1>INSALATA  RUSSA</h1>
+<img src="immagini/insalatarussa.png" alt="insalata russa" title="insalata russa" id="insalatarussa"/>
+
+<br/>
+
+<h2> Tabella ingredienti </h2>
+<table class="table">
+		<tr>
+		<th> Ingedienti </th>
+		<th> Quanità </th>
+		</tr>
+		<tr>
+		<td> Patate </td>
+		<td> 400 g </td>
+		</tr>
+		<tr>
+		<td> Piselli surgelati </td>
+		<td> 300 g </td>
+		</tr>
+		<tr>
+		<td> Carote </td>
+		<td> 200g  </td>
+		</tr>
+		<tr>
+		<td> Cetriolini sott'aceto </td>
+		<td> 150 g </td>
+		</tr>
+		<tr>
+		<td> Aceto di mele </td>
+		<td> 1 cucchiaino </td>
+		</tr>
+		<tr>
+		<td> Olio Extravergine d'oliva </td>
+		<td> 1 cucchiaino </td>
+		</tr>
+		<tr>
+		<td> Sale fino </td>
+		<td> q.b. </td>
+		</tr>
+		</table>
+<br/><br/><br/>
+<h2> Procedimento </h2>
+<ol>
+<li>Per preparare l’Insalata Russa iniziate lavando tutte le verdure con l’acqua corrente, poi proseguite sbucciandole con l’aiuto di un pelapatate e concludete tagliando le patate e le carote a dadini. In una pentola con coperchio fate cuocere le patate (10 minuti), dopo 3 minuti aggiungete anche le carote e dopo 6 minuti aggiungete anche i pisellini. Raccogliete le verdure con una schiumarola e fatele raffreddare.     Una volta che le verdure saranno pronte e le avrete fatte raffreddare, raccoglietele una ciotola ampia, condite con olio, aceto e sale. </li>
+<li> Quando le verdure saranno ben raffreddate mettetele in una ciotola, tagliate a pezzettini i cetriolini, uniteli alle verdure e mescolate per bene.</li>
+<li>Preparate ora la maionese mettendo in un boccale per frullatore ad immersione l’olio di semi, l’uovo, il succo di limone, un pizzico di sale ed inserite il frullatore. Facendo leggeri movimenti in su ed in giù montate la maionese ben ferma. </li>
+<li>Aggiungete qualche cucchiaio di maionese alle verdure, mescolate per bene ed al bisogno aggiungete altra maionese.</li>
+<li> Quando avrete ottenuto il rapporto maionese/verdure che più apprezzate riponete il tutto all’interno del frigorifero e lasciate riposare per un’ora circa in modo tale che la salsa si insaporisca e il tutto si raffreddi ulteriormente. Passato il tempo di riposo l’Insalata Russa Fatta in Casa è pronta per essere servita e gustata.</li>
+</ol>
+</article>
+<aside>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/8JndLagOq7U?si=1FggkkD4wpJeTekk" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</aside>
+<footer>
+Sito web di Alessia Lucente, Martina Mantella, Letizia Pacilli
+</footer>
+</body>
+</html>
